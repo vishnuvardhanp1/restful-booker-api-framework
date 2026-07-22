@@ -1,0 +1,19 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="RestAssured Restful Booker Suite">
+
+    <test name="Authentication Tests">
+
+        <classes>
+
+            <class name="testcases.LoginAuthTest"/>
+            <class name="testcases.CreateBookingTest"/>
+             <class name="testcases.GetBookingTest"/>
+              <class name="testcases.UpdateBookingTest"/>
+               <class name="testcases.PartialUpdateBookingTest"/>
+               <class name="testcases.DeleteBookingTest"/>
+        </classes>
+
+    </test>
+
+</suite>
